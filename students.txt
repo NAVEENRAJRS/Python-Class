@@ -1,0 +1,12 @@
+Name: Naveen
+Age: 25
+Course: PCMB
+------------------------
+Name: Sandhya
+Age: 25
+Course: PCB
+------------------------
+Name: monika
+Age: 25
+Course: PCB
+------------------------
