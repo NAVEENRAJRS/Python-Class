@@ -111,27 +111,86 @@
 
 # hierarchical inheritance
 
-class Animal:
-    def eat(self):
-        print("Animal is eating")
+# class Animal:
+#     def eat(self):
+#         print("Animal is eating")
 
-class Dog(Animal):
-    def bark(self):
-        print("Dog is barking")
+# class Dog(Animal):
+#     def bark(self):
+#         print("Dog is barking")
 
-class Cat(Animal):
-    def meow(self):
-        print("cat is meowing")
+# class Cat(Animal):
+#     def meow(self):
+#         print("cat is meowing")
 
-d = Dog()
-c = Cat()
+# d = Dog()
+# c = Cat()
 
-d.eat()
-d.bark()
+# d.eat()
+# d.bark()
 
-c.eat()
-c.meow()
+# c.eat()
+# c.meow()
 
 
+#### Polymorphism 
 
+# poly means many
+# morph  means forms
+
+# class Animal:
+#     def sound(self):
+#         print("Animals make sounds")
+
+# class Dog(Animal):
+#     def sound(self):
+#         print("Dog barks")
+
+# class Cat(Animal):
+#     def Sound(self):
+#         print("Cat meows")
+
+# dog = Dog()
+# cat = Cat()
+
+# Dog.sound()
+# Cat.sound()
+
+
+#### Abstraction
+
+
+from abc import ABC, abstractclassmethod
+
+class Shape(ABC):
+    @abstractclassmethod
+    def area(self):
+        pass
+
+class Circle(Shape):
+    def __init__(self, radius):
+        self.radius = radius
+    def area(self):
+        return 3.14*self.radius * self.radius
+
+class Rectangle(Shape):
+    def __init__(self, length, breadth):
+        self.length = length
+        self.breadth = breadth
+
+    def area(self):
+        return self.length * self.breadth
+
+
+c1 = Circle(5)
+r1 = Rectangle(10,5)
+
+
+print("Circle area", c1.area())
+print("Rectangle area", r1.area())
+        
+    
+
+
+    
 

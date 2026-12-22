@@ -111,8 +111,8 @@ with open("data.txt", "a") as file:
     file.write("Hello, World2\n")
  
 with open("data.txt", "r") as file:
-    print(file.readlines())
-    count = len(file.readlines())
+    lines = file.readlines()
+    count = len(lines)
     print("Number of lines in the file:", count)
 
 # Function to create a file and append data

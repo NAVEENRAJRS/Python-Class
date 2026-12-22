@@ -35,35 +35,35 @@
 
 
 ## Bank account class
-class BankAccount:
-    def __init__(self, account_number, account_holder, balance=0):
-        self.account_number = account_number
-        self.account_holder = account_holder
-        self.balance = balance
+# class BankAccount:
+#     def __init__(self, account_number, account_holder, balance=0):
+#         self.account_number = account_number
+#         self.account_holder = account_holder
+#         self.balance = balance
 
-    def deposit(self, amount):
-        if amount > 0:
-            self.balance += amount
-            print(f"Deposited: {amount}. New Balance: {self.balance}")
-        else:
-            print("Deposit amount must be positive.")
+#     def deposit(self, amount):
+#         if amount > 0:
+#             self.balance += amount
+#             print(f"Deposited: {amount}. New Balance: {self.balance}")
+#         else:
+#             print("Deposit amount must be positive.")
 
-    def withdraw(self, amount):
-        if 0 < amount <= self.balance:
-            self.balance -= amount
-            print(f"Withdrew: {amount}. New Balance: {self.balance}")
-        else:
-            print("Invalid withdrawal amount.")
+#     def withdraw(self, amount):
+#         if 0 < amount <= self.balance:
+#             self.balance -= amount
+#             print(f"Withdrew: {amount}. New Balance: {self.balance}")
+#         else:
+#             print("Invalid withdrawal amount.")
 
-    def display_balance(self):
-        print(f"Account Number: {self.account_number}, Account Holder: {self.account_holder}, Balance: {self.balance}")
+#     def display_balance(self):
+#         print(f"Account Number: {self.account_number}, Account Holder: {self.account_holder}, Balance: {self.balance}")
 
 
-# Creating a bank account object
-account1 = BankAccount("123456789", "John Doe", 1000)
-# Performing operations on the bank account
-account1.display_balance()
-account1.deposit(500)
-account1.withdraw(200)
+# # Creating a bank account object
+# account1 = BankAccount("123456789", "John Doe", 1000)
+# # Performing operations on the bank account
+# account1.display_balance()
+# account1.deposit(500)
+# account1.withdraw(200)
 
 
